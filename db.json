@@ -1,0 +1,70 @@
+{
+  "all-resumes": [
+    {
+      "id": "f239",
+      "professionalData": {
+        "name": "zen",
+        "JobTitle": "Frontend Developer",
+        "location": "Ernakulam",
+        "email": "zen@gmail.com",
+        "phone": "9087564123",
+        "github": "zen@github.com",
+        "linkedin": "zen@linkedin.com",
+        "portfolio": "zen@profile.com"
+      },
+      "educationData": {
+        "course": "CS",
+        "college": "ABC College",
+        "university": "Abc University",
+        "year": "2015"
+      },
+      "experience": {
+        "jobRole": "frontend developer",
+        "company": "bcd company",
+        "jobLoc": "Ernakulam",
+        "duration": "1"
+      },
+      "skill": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "REACT"
+      ],
+      "summary": "mnbvcxzasdfghjklpoiuytrewqafdfda"
+    },
+    {
+      "id": "3d62",
+      "professionalData": {
+        "name": "Max K",
+        "JobTitle": "Fulll stack developer",
+        "location": "Ernakulam",
+        "email": "maxK@gmail.com",
+        "phone": "9087612345",
+        "github": "max@github.com",
+        "linkedin": "max@linkedin.com",
+        "portfolio": "max@profile.com"
+      },
+      "educationData": {
+        "course": "BTech CSE",
+        "college": "Abc College",
+        "university": "Deg University",
+        "year": "2022"
+      },
+      "experience": {
+        "jobRole": "MEARN Intern",
+        "company": "Techno",
+        "jobLoc": "Ernakulam",
+        "duration": "6 Months"
+      },
+      "skill": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "REACT",
+        "MongoDB",
+        "NodeJS"
+      ],
+      "summary": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book."
+    }
+  ]
+}
